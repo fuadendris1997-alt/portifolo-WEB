@@ -12,6 +12,10 @@ py -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
+## Deploy to Vercel
+
+Import this folder as the project root and select **Other** as the framework preset. Leave the Build Command and Output Directory empty; Vercel will serve `index.html` and the referenced static files directly. No `package.json` or custom `vercel.json` is required.
+
 ## Personalize placeholders
 
 - Add a LinkedIn URL to the links marked as LinkedIn placeholders.
